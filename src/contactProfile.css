@@ -1,0 +1,149 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  background: #b6932f;
+  min-height: 100vh;
+  padding: 20px 16px 40px;
+}
+
+/* ===== HEADER ===== */
+.header {
+  text-align: center;
+  color: black;
+}
+
+/* AVATAR DENGAN BORDER PUTIH */
+/* AVATAR KOTAK ROUNDED */
+/* KOTAK PUTIH LUAR */
+/* BINGKAI PUTIH KOTAK */
+.avatar {
+  width: 110px;
+  height: 110px;
+  background: #fff;
+  margin: 0 auto 12px;
+
+  padding: 6px;          /* border putih */
+  border-radius: 0;      /* ⬅️ PENTING: KOTAK SIKU */
+
+  box-sizing: border-box;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+}
+
+/* FOTO DI DALAM */
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;      /* foto juga kotak */
+  display: block;
+}
+
+
+.avatar-img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  /* fokus ke atas supaya kepala tidak kepotong */
+  object-position: center 0%;  /* bisa 0%–15% */
+
+  border-radius: 0;
+  display: block;
+}
+
+/* NAMA */
+.header h1 {
+  margin: 8px 0 6px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* JABATAN */
+.header .title {
+  font-size: 14px;
+  line-height: 1.4;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 24px 0;
+}
+
+.action-btn {
+  width: 56px;
+  height: 56px;
+  background: white;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 22px;
+  text-decoration: none;
+  color: black;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== INFO CARD ===== */
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 12px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.info-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.info-icon {
+  font-size: 20px;
+}
+
+.info-content {
+  flex: 1;
+}
+
+.info-title {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.info-subtitle {
+  font-size: 13px;
+  color: #777;
+  margin-top: 2px;
+}
+
+.divider {
+  height: 1px;
+  background: #eee;
+  margin: 12px 0;
+}
+
+.link {
+  color: #2a6df4;
+  font-size: 14px;
+  text-decoration: none;
+}
